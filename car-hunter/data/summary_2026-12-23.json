@@ -1,0 +1,509 @@
+{
+  "run_date": "2026-12-23",
+  "brief": {
+    "headline": "확실한 기회는 없습니다. 다만 아래 3대는 싼 이유를 못 찾았습니다",
+    "tone": "watch",
+    "changes": [
+      "가격 내림 27건 (300만원 이상 3건)",
+      "새 매물 3건",
+      "사라짐 11건"
+    ]
+  },
+  "top_listings": [
+    {
+      "rank": 1,
+      "plate_no": "36나5637",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 11,
+      "mileage_km": 62957,
+      "price_manwon": 7090,
+      "fair_price_manwon": 8367,
+      "value_gap_manwon": 1277,
+      "value_gap_pct": 15.26,
+      "value_gap_sigma": 1.78,
+      "value_verdict": "일부 설명됨",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43189621"
+    },
+    {
+      "rank": 2,
+      "plate_no": "26어3629",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 12,
+      "mileage_km": 60104,
+      "price_manwon": 7350,
+      "fair_price_manwon": 8625,
+      "value_gap_manwon": 1275,
+      "value_gap_pct": 14.78,
+      "value_gap_sigma": 1.77,
+      "value_verdict": "일부 설명됨",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43340445"
+    },
+    {
+      "rank": 3,
+      "plate_no": "21머7080",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 11,
+      "mileage_km": 36819,
+      "price_manwon": 7500,
+      "fair_price_manwon": 8797,
+      "value_gap_manwon": 1297,
+      "value_gap_pct": 14.75,
+      "value_gap_sigma": 1.81,
+      "value_verdict": "일부 설명됨",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43363044"
+    },
+    {
+      "rank": 4,
+      "plate_no": "29보2085",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 11,
+      "mileage_km": 37694,
+      "price_manwon": 7850,
+      "fair_price_manwon": 8891,
+      "value_gap_manwon": 1041,
+      "value_gap_pct": 11.71,
+      "value_gap_sigma": 1.45,
+      "value_verdict": "설명되지 않는 저평가",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43288661"
+    },
+    {
+      "rank": 5,
+      "plate_no": "64조1540",
+      "model_label": "벤츠 EQE SUV",
+      "trim": "EQE350 4MATIC",
+      "year": 2025,
+      "month": 5,
+      "mileage_km": 16600,
+      "price_manwon": 6890,
+      "fair_price_manwon": 7666,
+      "value_gap_manwon": 776,
+      "value_gap_pct": 10.12,
+      "value_gap_sigma": 1.95,
+      "value_verdict": "일부 설명됨",
+      "risk_flags": [],
+      "vin_verified": true,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=42622715"
+    },
+    {
+      "rank": 6,
+      "plate_no": "01너3002",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 7,
+      "mileage_km": 40528,
+      "price_manwon": 7390,
+      "fair_price_manwon": 8128,
+      "value_gap_manwon": 738,
+      "value_gap_pct": 9.08,
+      "value_gap_sigma": 1.03,
+      "value_verdict": "일부 설명됨",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=42695686"
+    },
+    {
+      "rank": 7,
+      "plate_no": "31너3783",
+      "model_label": "벤츠 EQE SUV",
+      "trim": "EQE350 4MATIC",
+      "year": 2023,
+      "month": 8,
+      "mileage_km": 110762,
+      "price_manwon": 5390,
+      "fair_price_manwon": 5659,
+      "value_gap_manwon": 269,
+      "value_gap_pct": 4.75,
+      "value_gap_sigma": 0.69,
+      "value_verdict": "일부 설명됨",
+      "risk_flags": [
+        {
+          "label": "과주행 연 3.3만km",
+          "level": "bad"
+        },
+        {
+          "label": "주행 11만km",
+          "level": "bad"
+        },
+        {
+          "label": "배터리 보증 31%",
+          "level": "warn"
+        }
+      ],
+      "vin_verified": true,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=42553711"
+    },
+    {
+      "rank": 8,
+      "plate_no": "40고7664",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 12,
+      "mileage_km": 56894,
+      "price_manwon": 8190,
+      "fair_price_manwon": 8566,
+      "value_gap_manwon": 376,
+      "value_gap_pct": 4.39,
+      "value_gap_sigma": 0.52,
+      "value_verdict": "일부 설명됨",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43209052"
+    },
+    {
+      "rank": 9,
+      "plate_no": "25소0768",
+      "model_label": "벤츠 EQE SUV",
+      "trim": "EQE350 4MATIC",
+      "year": 2023,
+      "month": 12,
+      "mileage_km": 24511,
+      "price_manwon": 6490,
+      "fair_price_manwon": 6709,
+      "value_gap_manwon": 219,
+      "value_gap_pct": 3.27,
+      "value_gap_sigma": 0.57,
+      "value_verdict": "설명되지 않는 저평가",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43140321"
+    },
+    {
+      "rank": 10,
+      "plate_no": "43마7717",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 10,
+      "mileage_km": 55000,
+      "price_manwon": 7599,
+      "fair_price_manwon": 7802,
+      "value_gap_manwon": 203,
+      "value_gap_pct": 2.61,
+      "value_gap_sigma": 0.28,
+      "value_verdict": "일부 설명됨",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43191510"
+    },
+    {
+      "rank": 11,
+      "plate_no": "52노1969",
+      "model_label": "벤츠 EQE SUV",
+      "trim": "EQE350 4MATIC",
+      "year": 2023,
+      "month": 12,
+      "mileage_km": 34579,
+      "price_manwon": 6350,
+      "fair_price_manwon": 6506,
+      "value_gap_manwon": 156,
+      "value_gap_pct": 2.4,
+      "value_gap_sigma": 0.4,
+      "value_verdict": "할인 이유 충분",
+      "risk_flags": [
+        {
+          "label": "성능기록부 사진뿐",
+          "level": "warn"
+        }
+      ],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=40706711"
+    },
+    {
+      "rank": 12,
+      "plate_no": "06소7832",
+      "model_label": "벤츠 EQE SUV",
+      "trim": "EQE350 4MATIC",
+      "year": 2023,
+      "month": 9,
+      "mileage_km": 28140,
+      "price_manwon": 6440,
+      "fair_price_manwon": 6586,
+      "value_gap_manwon": 146,
+      "value_gap_pct": 2.22,
+      "value_gap_sigma": 0.38,
+      "value_verdict": "설명되지 않는 저평가",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43140599"
+    },
+    {
+      "rank": 13,
+      "plate_no": "49어5046",
+      "model_label": "벤츠 EQE SUV",
+      "trim": "EQE350 4MATIC",
+      "year": 2023,
+      "month": 12,
+      "mileage_km": 20000,
+      "price_manwon": 6700,
+      "fair_price_manwon": 6779,
+      "value_gap_manwon": 79,
+      "value_gap_pct": 1.17,
+      "value_gap_sigma": 0.2,
+      "value_verdict": "설명되지 않는 저평가",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43091708"
+    },
+    {
+      "rank": 14,
+      "plate_no": "01두8972",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 2,
+      "mileage_km": 91612,
+      "price_manwon": 7090,
+      "fair_price_manwon": 7140,
+      "value_gap_manwon": 50,
+      "value_gap_pct": 0.7,
+      "value_gap_sigma": 0.07,
+      "value_verdict": "설명되지 않는 저평가",
+      "risk_flags": [
+        {
+          "label": "배터리 보증 43%",
+          "level": "warn"
+        }
+      ],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43267576"
+    },
+    {
+      "rank": 15,
+      "plate_no": "63버0557",
+      "model_label": "벤츠 EQE SUV",
+      "trim": "EQE350 4MATIC",
+      "year": 2023,
+      "month": 12,
+      "mileage_km": 70883,
+      "price_manwon": 6100,
+      "fair_price_manwon": 6142,
+      "value_gap_manwon": 42,
+      "value_gap_pct": 0.68,
+      "value_gap_sigma": 0.11,
+      "value_verdict": "할인 이유 충분",
+      "risk_flags": [
+        {
+          "label": "과주행 연 2.5만km",
+          "level": "warn"
+        },
+        {
+          "label": "성능기록부 사진뿐",
+          "level": "warn"
+        }
+      ],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43303376"
+    },
+    {
+      "rank": 16,
+      "plate_no": "03구1924",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2024,
+      "month": 7,
+      "mileage_km": 46936,
+      "price_manwon": 9300,
+      "fair_price_manwon": 9290,
+      "value_gap_manwon": -10,
+      "value_gap_pct": -0.11,
+      "value_gap_sigma": -0.01,
+      "value_verdict": "고평가",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=42440403"
+    },
+    {
+      "rank": 17,
+      "plate_no": "02두7915",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 7,
+      "mileage_km": 108968,
+      "price_manwon": 6490,
+      "fair_price_manwon": 6448,
+      "value_gap_manwon": -42,
+      "value_gap_pct": -0.65,
+      "value_gap_sigma": -0.06,
+      "value_verdict": "고평가",
+      "risk_flags": [
+        {
+          "label": "과주행 연 3.1만km",
+          "level": "bad"
+        },
+        {
+          "label": "주행 11만km",
+          "level": "bad"
+        },
+        {
+          "label": "배터리 보증 32%",
+          "level": "warn"
+        }
+      ],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43189542"
+    },
+    {
+      "rank": 18,
+      "plate_no": "53서7815",
+      "model_label": "벤츠 EQE SUV",
+      "trim": "EQE350 4MATIC",
+      "year": 2023,
+      "month": 9,
+      "mileage_km": 43818,
+      "price_manwon": 6490,
+      "fair_price_manwon": 6405,
+      "value_gap_manwon": -85,
+      "value_gap_pct": -1.33,
+      "value_gap_sigma": -0.22,
+      "value_verdict": "고평가",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43280033"
+    },
+    {
+      "rank": 19,
+      "plate_no": "43노2570",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2023,
+      "month": 12,
+      "mileage_km": 37469,
+      "price_manwon": 8900,
+      "fair_price_manwon": 8777,
+      "value_gap_manwon": -123,
+      "value_gap_pct": -1.41,
+      "value_gap_sigma": -0.17,
+      "value_verdict": "고평가",
+      "risk_flags": [
+        {
+          "label": "성능기록부 사진뿐",
+          "level": "warn"
+        }
+      ],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43384152"
+    },
+    {
+      "rank": 20,
+      "plate_no": "10가3609",
+      "model_label": "BMW iX",
+      "trim": "xDrive50 스포츠 플러스",
+      "year": 2024,
+      "month": 2,
+      "mileage_km": 54385,
+      "price_manwon": 8750,
+      "fair_price_manwon": 8625,
+      "value_gap_manwon": -125,
+      "value_gap_pct": -1.45,
+      "value_gap_sigma": -0.17,
+      "value_verdict": "고평가",
+      "risk_flags": [],
+      "vin_verified": false,
+      "listing_url": "http://www.encar.com/dc/dc_cardetailview.do?carid=43080718"
+    }
+  ],
+  "weekly_diff": {
+    "price_down": [
+      {
+        "plate_no": "64주4254",
+        "model_label": "벤츠 EQE SUV",
+        "price_manwon": 5890,
+        "price_change_manwon": -3000
+      },
+      {
+        "plate_no": "126소7860",
+        "model_label": "벤츠 EQE SUV",
+        "price_manwon": 6900,
+        "price_change_manwon": -750
+      },
+      {
+        "plate_no": "",
+        "model_label": "BMW iX",
+        "price_manwon": 12900,
+        "price_change_manwon": -300
+      },
+      {
+        "plate_no": "",
+        "model_label": "BMW iX",
+        "price_manwon": 8550,
+        "price_change_manwon": -200
+      },
+      {
+        "plate_no": "",
+        "model_label": "BMW iX",
+        "price_manwon": 8550,
+        "price_change_manwon": -200
+      },
+      {
+        "plate_no": "",
+        "model_label": "BMW iX",
+        "price_manwon": 12500,
+        "price_change_manwon": -200
+      },
+      {
+        "plate_no": "",
+        "model_label": "BMW iX",
+        "price_manwon": 12500,
+        "price_change_manwon": -200
+      },
+      {
+        "plate_no": "01더1155",
+        "model_label": "BMW iX",
+        "price_manwon": 9200,
+        "price_change_manwon": -200
+      },
+      {
+        "plate_no": "49어5046",
+        "model_label": "벤츠 EQE SUV",
+        "price_manwon": 6700,
+        "price_change_manwon": -150
+      },
+      {
+        "plate_no": "36더2618",
+        "model_label": "벤츠 EQE SUV",
+        "price_manwon": 6150,
+        "price_change_manwon": -150
+      }
+    ],
+    "new_listings": [
+      {
+        "plate_no": "43노2570",
+        "model_label": "BMW iX",
+        "price_manwon": 8900,
+        "mileage_km": 37469
+      },
+      {
+        "plate_no": "34부4185",
+        "model_label": "BMW iX",
+        "price_manwon": 7900,
+        "mileage_km": 48772
+      },
+      {
+        "plate_no": "67루2457",
+        "model_label": "벤츠 EQE SUV",
+        "price_manwon": 5790,
+        "mileage_km": 50459
+      }
+    ],
+    "gone_count": 11
+  }
+}
