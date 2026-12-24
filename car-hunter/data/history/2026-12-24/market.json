@@ -1,0 +1,144 @@
+{
+  "ix_xdrive50": {
+    "key": "ix_xdrive50",
+    "label": "BMW iX",
+    "n": 17,
+    "method": "ratio",
+    "intercept": 0.8035466122176844,
+    "coef_age": -0.05600609929986437,
+    "coef_km": -0.0010470373158115373,
+    "median_price": 9250.0,
+    "median_ratio": 0.7282184655396619,
+    "r2": 0.8695136622298005,
+    "resid_std": 0.046998271159967284,
+    "price_min": 5940.0,
+    "price_max": 11200.0,
+    "origin_min": 12260.0,
+    "origin_max": 15920.0,
+    "low_confidence": false,
+    "basis": "무사고",
+    "n_clean": 17,
+    "accident_scale": 1.0,
+    "n_dropped": 0,
+    "dropped_note": "",
+    "n_lease": 0,
+    "km_coverage_note": "회귀 표본 17대 중 5만km 초과가 4대뿐입니다 (상위90% 60,104km / 전체 표본은 91,816km). 주행거리 계수가 약하게 추정돼 과주행 매물의 흠결이 과소평가될 수 있습니다.",
+    "trim_offsets": {},
+    "trim_stats": [
+      {
+        "trim": "XDRIVE45",
+        "n": 7,
+        "mean_pct": 1.0715346189937727,
+        "se_pct": 1.617262875452661,
+        "t": 0.6625605739536051,
+        "applied": false,
+        "why": "t=0.66 — 우연과 구분되지 않아 반영하지 않음"
+      },
+      {
+        "trim": "XDRIVE50",
+        "n": 4,
+        "mean_pct": -3.4468652930661468,
+        "se_pct": 2.415916552830619,
+        "t": -1.4267319328673056,
+        "applied": false,
+        "why": "표본 4대 — 5대 미만이라 반영하지 않음"
+      },
+      {
+        "trim": "XDRIVE60",
+        "n": 2,
+        "mean_pct": 0.6583088733828497,
+        "se_pct": 0.7533700742375838,
+        "t": 0.8738187192384343,
+        "applied": false,
+        "why": "표본 2대 — 5대 미만이라 반영하지 않음"
+      },
+      {
+        "trim": "XDRIVEM60",
+        "n": 1,
+        "mean_pct": -0.27668494257283954,
+        "se_pct": null,
+        "t": null,
+        "applied": false,
+        "why": "표본 1대 — 5대 미만이라 반영하지 않음"
+      },
+      {
+        "trim": "XDRIVE40",
+        "n": 1,
+        "mean_pct": 5.246786035114697,
+        "se_pct": null,
+        "t": null,
+        "applied": false,
+        "why": "표본 1대 — 5대 미만이라 반영하지 않음"
+      }
+    ],
+    "ref_retention": 0.5884116351065721
+  },
+  "eqe_suv_350": {
+    "key": "eqe_suv_350",
+    "label": "벤츠 EQE SUV",
+    "n": 41,
+    "method": "ratio",
+    "intercept": 0.7037581330312018,
+    "coef_age": -0.03201633427104127,
+    "coef_km": -0.0010245601112580868,
+    "median_price": 7600.0,
+    "median_ratio": 0.6480523432744978,
+    "r2": 0.6986975614320979,
+    "resid_std": 0.03595514962564722,
+    "price_min": 5390.0,
+    "price_max": 11650.0,
+    "origin_min": 10600.0,
+    "origin_max": 15500.0,
+    "low_confidence": false,
+    "basis": "무사고",
+    "n_clean": 41,
+    "accident_scale": 1.0,
+    "n_dropped": 0,
+    "dropped_note": "",
+    "n_lease": 0,
+    "km_coverage_note": "회귀 표본 41대 중 5만km 초과가 4대뿐입니다 (상위90% 43,134km / 전체 표본은 62,338km). 주행거리 계수가 약하게 추정돼 과주행 매물의 흠결이 과소평가될 수 있습니다.",
+    "trim_offsets": {
+      "EQE350": 0.0295978234892265,
+      "EQE500": -0.04122071207273348
+    },
+    "trim_stats": [
+      {
+        "trim": "EQE53 AMG 4MATIC+",
+        "n": 17,
+        "mean_pct": 0.49945649485443516,
+        "se_pct": 0.6399886157247583,
+        "t": 0.7804146551713629,
+        "applied": false,
+        "why": "t=0.78 — 우연과 구분되지 않아 반영하지 않음"
+      },
+      {
+        "trim": "EQE350",
+        "n": 10,
+        "mean_pct": 2.95978234892265,
+        "se_pct": 1.0394525874500966,
+        "t": 2.8474433414835736,
+        "applied": true,
+        "why": "t=2.85 — 반영"
+      },
+      {
+        "trim": "EQE500",
+        "n": 8,
+        "mean_pct": -4.122071207273348,
+        "se_pct": 0.6990970682314191,
+        "t": -5.896278778140772,
+        "applied": true,
+        "why": "t=-5.90 — 반영"
+      },
+      {
+        "trim": "EQE350+",
+        "n": 5,
+        "mean_pct": -1.0224028487129393,
+        "se_pct": 0.6821180058974827,
+        "t": -1.4988650642167607,
+        "applied": false,
+        "why": "t=-1.50 — 우연과 구분되지 않아 반영하지 않음"
+      }
+    ],
+    "ref_retention": 0.5616039252114642
+  }
+}
